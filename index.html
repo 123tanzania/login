@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hero Header Clone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --nav-bg1:#1f4e6b;
+      --nav-bg2:#153b56;
+      --btn:#2c4f86;
+      --btn2:#314a83;
+      --text:#eaf2ff;
+      --muted:rgba(255,255,255,.75);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      background:#0f2d3d;
+      color:#fff;
+    }
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:10;
+      height:64px;
+      display:flex;
+      align-items:center;
+      background:linear-gradient(180deg,var(--nav-bg1),var(--nav-bg2));
+      padding:0 18px;
+      gap:14px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      color:var(--text);
+      font-weight:800;
+    }
+
+    .searchRow{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      flex:1;
+    }
+
+    .input{
+      height:38px;
+      border-radius:3px;
+      border:1px solid rgba(0,0,0,.25);
+      background:#fff;
+      color:#1b2b38;
+      padding:0 12px;
+      font-size:14px;
+    }
+
+    .queryWrap{
+      display:flex;
+      flex:1;
+    }
+
+    .query{
+      flex:1;
+      border-radius:3px 0 0 3px;
+      border-right:none;
+    }
+
+    .searchBtn{
+      height:38px;
+      width:64px;
+      border:none;
+      background:#2b56a6;
+      color:#fff;
+      cursor:pointer;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+    }
+
+    .actionBtn{
+      height:38px;
+      padding:0 14px;
+      border-radius:4px;
+      border:1px solid rgba(0,0,0,.35);
+      background:#2a447e;
+      color:#fff;
+      font-weight:700;
+      display:flex;
+      align-items:center;
+      gap:8px;
+      cursor:pointer;
+      text-decoration:none;
+    }
+
+    .ghost{
+      background:transparent;
+      border:1px solid rgba(255,255,255,.3);
+    }
+
+    .plus{
+      background:rgba(255,255,255,.2);
+      padding:2px 6px;
+      border-radius:3px;
+    }
+
+    .hero{
+      height:520px;
+      background:url("https://images.unsplash.com/photo-1526378722370-1c6a4b06e3fa?auto=format&fit=crop&w=1900&q=70") center/cover no-repeat;
+      display:flex;
+      align-items:center;
+    }
+
+    .heroContent{
+      padding:40px;
+    }
+
+    .title{
+      font-size:40px;
+      font-weight:800;
+    }
+
+    .meta{
+      color:#ddd;
+    }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">ALL PAGES ▾</div>
+
+  <div class="searchRow">
+    <input class="input" placeholder="Enter city" />
+
+    <div class="queryWrap">
+      <input class="input query" placeholder="Search..." />
+      <button class="searchBtn">🔍</button>
+    </div>
+  </div>
+
+  <div class="actions">
+    <!-- ✅ FIXED SIGN IN BUTTON -->
+    <a href="https://123tanzania.github.io/account/" class="actionBtn ghost">
+      Sign In
+    </a>
+
+    <a href="#" class="actionBtn"><span class="plus">+</span> Add Listing</a>
+    <a href="#" class="actionBtn"><span class="plus">+</span> Add Job</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="heroContent">
+    <h1 class="title">REINDEER INVESTMENT LTD</h1>
+    <p class="meta">P.O. Box 40266, Dar Es Salaam</p>
+    <p class="meta">+255 (22) 2181534</p>
+  </div>
+</section>
+
+</body>
+</html>
